@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d1013">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,noarchive">
+<meta name="description" content="Co-Creator is a private Mac workspace for researching founder videos and planning titles and thumbnails.">
+<title>Co-Creator · Privacy policy</title>
+<link rel="icon" href="play.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="review.css">
+</head>
+<body class="privacy">
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap line">
+<a class="word" href="index.html" aria-label="Co-Creator home"><img src="play.svg" alt="" width="41" height="26"><img src="word.svg" alt="Co-Creator" width="132" height="28"></a>
+<nav aria-label="Site"><a href="index.html">Overview</a><a href="walkthrough.html">Walkthrough</a><a href="privacy.html" aria-current="page">Privacy policy</a><a href="terms.html">Terms of use</a><a class="contact" href="mailto:zadok@s23operations.com">Contact</a></nav>
+</div></header>
+<main id="main" tabindex="-1"><article class="policy"><div class="kicker">Co-Creator <span> / </span> Updated <time datetime="2026-12-13">December 13, 2026</time></div><h1>Privacy policy</h1>
+<p>Co-Creator uses <strong>YouTube API Services</strong> to display public uploads, channel names, video titles, publication dates, thumbnails and view counts. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+<p><strong>To request deletion</strong> or raise a privacy concern, email Zadok Pearlstein at <a href="mailto:zadok@s23operations.com">zadok@s23operations.com</a>. Identify the record, channel or video and say what you want removed. Never send passwords or API keys.</p>
+<p>To clear the public upload list yourself, remove the YouTube key in <strong>Connections</strong> and refresh. This also clears the separate monitoring cache. Your saved channel list and imported records remain on the Mac.</p>
+
+<h2>The public website and the private app</h2>
+<p>This information site describes the private app. Visiting these pages does not open the workspace or give the site access to its files. When you visit a copy hosted on GitHub Pages, GitHub logs your IP address for security, including when you are signed out. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+<p>If you email the owner, your email address and message go to the owner and the email services involved. Include only the details needed to identify your request.</p>
+
+<h2>Your privacy choices</h2>
+<p>The private app runs on one Mac. It asks for agreement to this policy and the <a href="terms.html">Terms of use</a> before opening the workspace in your browser. The browser stores your choice locally. Declining keeps the workspace closed. You can return with <strong>Review my choice</strong>.</p>
+<p>To withdraw, open <strong>Privacy choices</strong> and select <strong>Withdraw consent</strong>. This closes the workspace in that browser. Files, saved connections and background checks remain in place. Manage services in <strong>Connections</strong> before withdrawing. Stop the local server to stop background checks and disable automatic startup if configured.</p>
+
+<h2>What the app keeps on the Mac</h2>
+<p>Co-Creator uses your material to find examples, compare performance, test ideas and plan titles and thumbnails. Anyone with access to the local installation may be able to see this information.</p>
+<ul>
+  <li>Browser storage holds the current draft and preferences. Session storage can also hold artwork job details. Co-Creator does not serve ads or set advertising cookies.</li>
+  <li>The project’s <code>.local/</code> folder holds settings, saved projects, photos, persona notes, images, bookmarks, experiments, imports, research caches and measurement history. It also holds API keys and OpenArt tokens without application-level encryption. The optional login service keeps a separate server log.</li>
+  <li>Script PDFs stay in the browser. Extracted text can become part of a draft or saved project. The Mac dictation helper processes speech on the device. Browser dictation may send audio to the browser’s speech provider. Co-Creator keeps the resulting draft text and does not save recordings.</li>
+</ul>
+
+<h2>How YouTube data is handled</h2>
+<p>With a configured key, the local server sends Google that key and requests public information using channel handles, playlist IDs and video IDs. The browser can request images directly from YouTube’s thumbnail servers, which receive your IP address. Co-Creator does not request YouTube passwords, use YouTube OAuth, access private channel analytics or post to YouTube.</p>
+<p>Public discovery normally refreshes every six hours while the server runs. The display list expires from server memory after one day. The app saves channel choices and a daily request count separately. Discovery results alone do not feed the prediction model.</p>
+<p><strong>Optional monitoring requires separate project approval.</strong> If authorized and enabled, the monitor checks public visibility, duration and live status. It stores public metadata, thumbnail links and timed view counts for performance comparisons and forecasts. The monitor stores no video files or thumbnail images.</p>
+<p>The monitor checks availability weekly while running and removes unavailable items when detected. At the next check it removes records unverified for 29 days or published at least 365 days ago. Cleanup pauses when the server stops. Disabling monitoring or replacing the key clears this cache.</p>
+
+<h2>Other services and sharing</h2>
+<ul>
+  <li>The server requests public discussions, trends and project information from Hacker News, Mastodon, Google Trends and GitHub. It caches results locally. External sites you visit may use their own cookies and storage.</li>
+  <li>The built-in writer runs locally. Optional choices include local Ollama, Anthropic and OpenAI. Depending on the request, a connected writer may receive a brief, title, script text, notes, research examples and approved images. The Claude Code connector can return selected research, imported examples and planning results to the calling assistant.</li>
+  <li>Connecting OpenArt allows access to project details, uploads and creations. Requesting a quote can send prompts and approved reference photos to OpenArt even if you decline generation. Disconnecting clears local tokens and requests revocation. Previously uploaded copies remain with OpenArt.</li>
+</ul>
+
+<h2>Removing stored information</h2>
+<p>Use <strong>Connections</strong> to edit saved handles, remove local keys or disconnect OpenArt. Manage the YouTube key itself in <a href="https://console.cloud.google.com/apis/credentials">Google Cloud</a>. You can review or revoke account grants in <a href="https://security.google.com/settings/security/permissions">Google account permissions</a>. This app creates no YouTube account grant.</p>
+<p>Saved work has no general automatic deletion date. Removing an import leaves its measurements in <code>.local/history.sqlite</code>. For targeted deletion, email <a href="mailto:zadok@s23operations.com">zadok@s23operations.com</a> with the relevant identifier.</p>
+<p>For a complete local reset, disable automatic startup, stop the server, clear the local app’s browser data and delete the project’s <code>.local/</code> folder. <strong>This deletes local work and saved credentials.</strong> Check logs, downloads, backups and provider copies separately. Each external service handles its copies under its own policies.</p>
+
+  <div class="end">Operated by Zadok Pearlstein · <a href="mailto:zadok@s23operations.com">zadok@s23operations.com</a></div></article></main>
+<footer><div class="wrap line"><div><strong>Co-Creator</strong> · Zadok Pearlstein<br><a href="mailto:zadok@s23operations.com">zadok@s23operations.com</a></div>
+<div><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a><a href="https://policies.google.com/privacy">Google Privacy Policy</a></div></div></footer>
+</body></html>
