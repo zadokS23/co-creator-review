@@ -51,3 +51,5 @@ video{width:100%;max-height:calc(100svh - 240px);min-height:180px;display:block;
 @media(max-width:520px){nav a[href="index.html"]{display:none}nav{column-gap:18px}}
 @media(max-width:380px){.walkthrough nav [aria-current]{display:inline}nav{column-gap:12px}}
 video{aspect-ratio:1920/1278;max-height:calc(100svh - 155px);object-fit:contain}
+.source .feature{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.yt-logo img{display:block;height:auto}.yt-logo{display:block;flex:none}
+@media(max-width:680px){.source .feature{gap:10px}.source .wrap{padding-block:24px}}
